@@ -14,11 +14,11 @@ func _enter_tree() -> void:
 	_build_categories()
 	_add_nodes()
 
-	#add_control_to_dock(EditorPlugin.DOCK_SLOT_RIGHT_UR, control)
+	add_control_to_dock(EditorPlugin.DOCK_SLOT_RIGHT_UR, control)
 
 func _exit_tree() -> void:
 	remove_custom_type(NOTE_3D_NAME)
-	#remove_control_from_docks(control)
+	remove_control_from_docks(control)
 
 func _build_categories():
 	if not ProjectSettings.has_setting(CATEGORY_SETTING):
